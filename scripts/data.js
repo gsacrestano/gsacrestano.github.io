@@ -20,8 +20,9 @@ const projectsData = [
     { label: "ComicVault", url: "https://github.com/gsacrestano/comicvault" },
     { label: "Astromark", url: "https://github.com/gsacrestano/astromark" },
     { label: "Astromark-AI", url: "https://github.com/gsacrestano/astromark-ai" },
-    { label: "Server DHCP on GNS3", url: "./static/notes/Progetto_Reti.zip" },
-    { label: "Gossip Learning IDS on ESP32", url: "https://github.com/gsacrestano/gossip-ids-esp32" }
+    { label: "Server DHCP on GNS3", url: "./static/file/Progetto_Reti.zip" },
+    { label: "Gossip Learning IDS on ESP32", url: "https://github.com/gsacrestano/gossip-ids-esp32" },
+    { label: "ESP32 secure captive portal", url: "https://github.com/gsacrestano/esp32-secure-captive-portal" }
 ];
 
 const contacts = [

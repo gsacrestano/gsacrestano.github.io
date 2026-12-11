@@ -22,7 +22,8 @@ const projectsData = [
     { label: "Astromark-AI", url: "https://github.com/gsacrestano/astromark-ai" },
     { label: "Server DHCP on GNS3", url: "./static/file/Progetto_Reti.zip" },
     { label: "Gossip Learning IDS on ESP32", url: "https://github.com/gsacrestano/gossip-ids-esp32" },
-    { label: "ESP32 secure captive portal", url: "https://github.com/gsacrestano/esp32-secure-captive-portal" }
+    { label: "ESP32 secure captive portal", url: "https://github.com/gsacrestano/esp32-secure-captive-portal" },
+    { label: "Smart-Loo-Monitor", url: "https://github.com/gsacrestano/smart-loo-monitor" }
 ];
 
 const contacts = [
